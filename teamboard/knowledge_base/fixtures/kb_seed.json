@@ -1,0 +1,92 @@
+[
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 1,
+    "fields": {
+      "question": "How do I select related objects in Django ORM?",
+      "answer": "Use select_related() for ForeignKey/OneToOne relationships and prefetch_related() for ManyToMany. select_related performs a SQL JOIN while prefetch_related does a separate query. Example: Book.objects.select_related('author').all()",
+      "category": "database"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 2,
+    "fields": {
+      "question": "What is select_related in Django ORM?",
+      "answer": "select_related performs a SQL JOIN and returns a single queryset with related objects included. It's ideal for ForeignKey and OneToOneField relationships. Use it to reduce the number of database queries.",
+      "category": "database"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 3,
+    "fields": {
+      "question": "What is JWT authentication?",
+      "answer": "JWT (JSON Web Token) is a compact, URL-safe token format used for authentication. It contains a header, payload, and signature. In Django REST Framework, use djangorestframework-simplejwt for implementation.",
+      "category": "authentication"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 4,
+    "fields": {
+      "question": "How do I use Django signals?",
+      "answer": "Django signals allow decoupled components to get notified when actions occur. Use post_save to trigger logic after a model is saved. Register the signal handler in AppConfig.ready() to avoid double registration.",
+      "category": "django"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 5,
+    "fields": {
+      "question": "What is the difference between SQL JOIN and subquery?",
+      "answer": "A SQL JOIN combines rows from two or more tables based on a related column. A subquery is a query nested inside another query. JOINs are generally faster for simple relationships while subqueries can be more readable for complex filters.",
+      "category": "database"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 6,
+    "fields": {
+      "question": "How does Django REST Framework handle serialization?",
+      "answer": "DRF serializers convert complex data types like Django model instances into Python native datatypes that can then be rendered into JSON. ModelSerializer auto-generates fields from a model. Use validate_<field> for field-level validation.",
+      "category": "django"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 7,
+    "fields": {
+      "question": "What is Django ORM aggregation?",
+      "answer": "Django ORM aggregation uses functions like Count, Sum, Avg, Max, Min via .annotate() and .aggregate(). Use .values().annotate() to group by a field. Example: Query.objects.values('search_term').annotate(count=Count('id')).order_by('-count')",
+      "category": "database"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 8,
+    "fields": {
+      "question": "How do I create a custom permission in DRF?",
+      "answer": "Subclass rest_framework.permissions.BasePermission and override has_permission(). Return True to allow access. Set permission_classes on the view. Example: class IsAdminOnly(BasePermission): def has_permission(self, request, view): return request.user.role == 'ADMIN'",
+      "category": "authentication"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 9,
+    "fields": {
+      "question": "What is a Django transaction?",
+      "answer": "Django transactions ensure database operations are atomic. Use transaction.atomic() as a decorator or context manager. If an exception occurs inside the block, all changes are rolled back. ACID compliance is maintained.",
+      "category": "database"
+    }
+  },
+  {
+    "model": "knowledge_base.apikey",
+    "pk": 10,
+    "fields": {
+      "question": "How do I implement pagination in Django REST Framework?",
+      "answer": "DRF supports PageNumberPagination, LimitOffsetPagination, and CursorPagination. Set DEFAULT_PAGINATION_CLASS in settings.py or override pagination_class on a view. PageNumberPagination splits results into fixed-size pages.",
+      "category": "django"
+    }
+  }
+]
